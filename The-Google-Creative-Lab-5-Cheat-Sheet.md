@@ -3,7 +3,7 @@
 Are you tired of tech interviews that expect you to jump through hoops in the name of "company culture" and "making things that matter"? Are you tired of application exercises that are simply unpaid labor in disguise? Here's a cheat sheet for Google's latest Creative Lab 5 [application](https://www.creativelab5.com) if you're stuck or just feel like gumming up their works or just want to make something cute and don't want to goof around in the console for hours. Here is a fool proof guide to getting that super important code crab seal of approval.
 
 ### Basic Tips:
-I completed the exercise using Google Chrome. It got buggy as hell by the end, so I would recommend turning off ad blocking plugins (including Ghostery) and anything else that might make things wonky. The page uses a canvas so you can't right click on elements to inspect them, but you can still just open up the console through the hamburger menu. The layering and animation functions are tricky so be gentle with them. If you have never used [Chrome Developer Tools](https://developer.chrome.com/devtools), now is the time to learn! 
+I completed the exercise using Google Chrome. It got buggy as hell by the end, so I would recommend turning off ad blocking plugins (including Ghostery) and anything else that might make things wonky. The page uses a canvas so you can't right click on elements to inspect them, but you can still just open up the console through the hamburger menu or whatever. If you have never used [Chrome Developer Tools](https://developer.chrome.com/devtools), now is the time to learn! The layering and animation functions are tricky so be gentle with them. The page will save your work, but again, kinda buggy, so I wouldn't trust it. If you want to get a better handle on the library they use for most of the functionality you can check it out [here](http://paperjs.org/).
 
 ### Basic Commands:
 * Undo: ⌘ + z
@@ -12,7 +12,7 @@ I completed the exercise using Google Chrome. It got buggy as hell by the end, s
 * Move layer to back: [
 * Nudge: ￩ ￪ ￫
 * Anchor Tool: ⌘ + click
-* Play/Pause animation: space par
+* Play/Pause animation: space bar
 * Select Group: click + drag -or- hold select & click multiple
 
 ### hidden.js
@@ -22,7 +22,7 @@ If you open up the Elements Tab in the Developer Tools in Chrome, you'll find a 
 "#CL5" has 5 classes, moony, turtle, wormtail, padfood, and prongs (LOL NERDS). Now you can start messing in the console.
 
 ## Console commands
-There's a ton of stuff you can do in the Console tab of Developer tools to control the page. I probably didn't find it all because I found the command to solve the final puzzle and just beat that part. Here's as much as I figured out:
+There's a ton of stuff you can do in the Console tab of Developer Tools to control the page. I probably didn't find it all because I found the command to solve the final puzzle and just beat that part. Here's as much as I figured out:
 
 ### adding JQuery
 I ended up using JQuery for my solution to the final puzzle and it was helpful to have in general. You can add it to the console by just copying everything from [here](http://code.jquery.com/jquery-latest.min.js) and pasting it in.
@@ -34,9 +34,9 @@ Typing this in gives you 3 hints: hint(), strokeWidth(), strokeColor().
 Typing this gets you 3 more hints: puzzle(), break(), join().
 
 ### puzzle()
-This gives you a hint to direct you to hidden.js
+This gives you a hint to direct you to hidden.js....
 
-### ¯\_(ツ)_/¯ 
+### ¯&#92;_(ツ)_/¯ 
 Type `document.getElementById('rabbit').className += 'turtle';` into the console to add the class to "#rabbit" as you were directed in hidden.js. This gives you 1 hint: weird()
 
 ### gradients

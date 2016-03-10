@@ -82,6 +82,6 @@ Pro-tip: #EA4235 is not the same as the Google brand color listed on [their own 
  
 ![](http://marthahipley.com/images/emoti-crab5.gif)
 
-Voila! Now you have a [beautiful entry](https://www.creativelab5.com/s/FmvZkP) into their dummo contest. If you need any other help or figure out that gradient thing just tweet at me, [@everyartisugly](https://twitter.com/everyartisugly).
+Voila! Now you have a [beautiful entry](https://www.creativelab5.com/s/FmvZkP) into their dummo contest. If you need any other help or you figure out that gradient thing just tweet at me, [@everyartisugly](https://twitter.com/everyartisugly).
 
 If you want to just play thru some dev puzzles FOR FUN, check out [Do You Even Dev](http://doyouevendev.org/).

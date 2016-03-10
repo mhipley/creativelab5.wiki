@@ -36,7 +36,6 @@ Typing this gets you 3 more hints: puzzle(), break(), join().
 ### puzzle()
 This gives you a hint to direct you to hidden.js....
 
-### ¯&#92;_(ツ)_/¯ 
 Type `document.getElementById('rabbit').className += 'turtle';` into the console to add the class to "#rabbit" as you were directed in hidden.js. This gives you 1 hint: weird()
 
 ### gradients

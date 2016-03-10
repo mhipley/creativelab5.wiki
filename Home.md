@@ -1,1 +1,83 @@
-Welcome to the creativelab5 wiki!
+![](http://marthahipley.com/images/hoops.gif)
+
+Are you tired of tech interviews that expect you to jump through hoops in the name of "company culture" and "making things that matter"? Are you tired of application exercises that are simply unpaid labor in disguise? Here's a cheat sheet for Google's latest Creative Lab 5 [application](https://www.creativelab5.com) if you're stuck or just feel like gumming up their works. Here is a fool proof guide to getting that super important code crab seal of approval.
+
+### Basic Tips:
+I completed the exercise using Google Chrome. It got buggy as hell by the end, so I would recommend turning off ad blocking plugins (including Ghostery) and anything else that might make things wonky. The page uses a canvas so you can't right click on elements to inspect them, but you can still just open up the console through the hamburger menu. The layering and animation functions are tricky so be gentle with them.
+
+### Basic Commands:
+* Undo: ⌘ + z
+* Duplicate layer: alt + drag
+* Move layer to front: ]
+* Move layer to back: [
+* Nudge: ￩ ￪ ￫
+* Anchor Tool: ⌘ + click
+* Play/Pause animation: space par
+* Select Group: click + drag -or- hold select & click multiple
+
+### hidden.js
+If you open up the Elements Tab in the Developer Tools in Chrome, you'll find a file called [hidden.js](https://www.creativelab5.com/scripts/hidden.js). If you open this file up in a new tab, you get a cute ascii picture of the Mona Lisa and a clue that reads:
+> YOU NEED TO ADD A CLASS TO THE DOM GET THE SECOND CLASS OF THE ELEMENT WITH THE ID CL5 AND ADD IT TO THE DIV WITH ID=RABBIT
+
+"#CL5" has 5 classes, moony, turtle, wormtail, padfood, and prongs (LOL NERDS). Now you can start messing in the console.
+
+## Console commands
+There's a ton of stuff you can do in the Console tab of Developer tools to control the page. I probably didn't find it all because I found the command to solve the final puzzle and just beat that part. Here's as much as I figured out:
+
+### adding JQuery
+I ended up using JQuery for my solution to the final puzzle and it was helpful to have in general. You can add it to the console by just copying everything from [here](http://code.jquery.com/jquery-latest.min.js) and pasting it in.
+
+### helloWorld()
+Typing this in gives you 3 hints: hint(), strokeWidth(), strokeColor().
+
+### hint()
+Typing this gets you 3 more hints: puzzle(), break(), join().
+
+### puzzle()
+This gives you a hint to direct you to hidden.js
+
+### ¯\_(ツ)_/¯ 
+Type `document.getElementById('rabbit').className += 'turtle';` into the console to add the class to "#rabbit" as you were directed in hidden.js. This gives you 1 hint: weird()
+
+### gradients
+I didn't rly mess with this but there's an array called gradient that includes "chocolate," "cookie," "metal," "nantucket," "ocean," "rainbow," "storm," and "sunset."
+
+### weird()
+Typing this in gets you another clue: decode() this: Y3JlYXRpdmVsYWI1LmNvbS9yYWJiaXRob2xl
+
+### decode()
+`decode("Y3JlYXRpdmVsYWI1LmNvbS9yYWJiaXRob2xl")` yields "Like N64 but better." 
+
+This is when I started to get bored with all the runaround.
+
+### editing elements
+When you click on an element on the page, the console tells you a cute name for it, ex. "Curtis." You can use all of the following commands to alter these elements:
+
+### fill()
+You can use this to change the fill color of an element, ex.: `Curtis.fill("#FF9900")`
+
+### strokeWidth()
+Use this to change the width of the stroke on any element, ex.: `Curtis.strokeWidth(5)`
+
+### strokeColor()
+I bet you're getting the hang of this. `Curtis.strokeColor("#FF9900")`
+
+### break()
+This breaks the edge of an element so that it's an open line. `Curtis.break()`
+
+### join()
+This rejoins the edge. The border on the text input is actually a broken shape to start. `Curtis.join()`
+
+You can also set variables for colors and use them in these functions.
+
+### activatePen()
+I found this one by just typing in letters and seeing what console would try to autocomplete. This gives you the "last challenge":
+> Call finalTest() with a function of your own that returns the closest Google logo color hex for any hex given.
+> For example, for #FF7BAC, it should return #EA4235. Make sure to accept and return uppercase hex.
+
+### finalTest()
+I was basically able to solve this by Googling LOL. I found [this stackoverflow thread](http://stackoverflow.com/questions/4057475/rounding-colour-values-to-the-nearest-of-a-small-set-of-colours) and then repurposed their work for my needs. Pro-tip: #EA4235 is not the same as the Google brand color listed on [their own brand guide](https://design.google.com/articles/evolving-the-google-identity/)!! According to that link it is #EA4*3*35! But whatever, it doesn't matter. You can just grab the code in [googlecolors.js](https://github.com/mhipley/creativelab5/blob/master/googlecolors.js) and then paste that inside of the finalTest() function. My code uses JQuery, so make sure you've already added that to the console. And now you have the elite TECHNO CRAB.
+ 
+![](http://marthahipley.com/images/emoti-crab5.gif)
+
+Voila! Now you have a [beautiful entry](https://www.creativelab5.com/s/FmvZkP) into their dummo contest. If you need any other help or figure out that gradient thing just tweet at me, @everyartisugly.

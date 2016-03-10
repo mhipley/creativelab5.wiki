@@ -1,9 +1,9 @@
 ![](http://marthahipley.com/images/hoops.gif)
 
-Are you tired of tech interviews that expect you to jump through hoops in the name of "company culture" and "making things that matter"? Are you tired of application exercises that are simply unpaid labor in disguise? Here's a cheat sheet for Google's latest Creative Lab 5 [application](https://www.creativelab5.com) if you're stuck or just feel like gumming up their works. Here is a fool proof guide to getting that super important code crab seal of approval.
+Are you tired of tech interviews that expect you to jump through hoops in the name of "company culture" and "making things that matter"? Are you tired of application exercises that are simply unpaid labor in disguise? Here's a cheat sheet for Google's latest Creative Lab 5 [application](https://www.creativelab5.com) if you're stuck or just feel like gumming up their works or just want to make something cute and don't want to goof around in the console for hours. Here is a fool proof guide to getting that super important code crab seal of approval.
 
 ### Basic Tips:
-I completed the exercise using Google Chrome. It got buggy as hell by the end, so I would recommend turning off ad blocking plugins (including Ghostery) and anything else that might make things wonky. The page uses a canvas so you can't right click on elements to inspect them, but you can still just open up the console through the hamburger menu. The layering and animation functions are tricky so be gentle with them.
+I completed the exercise using Google Chrome. It got buggy as hell by the end, so I would recommend turning off ad blocking plugins (including Ghostery) and anything else that might make things wonky. The page uses a canvas so you can't right click on elements to inspect them, but you can still just open up the console through the hamburger menu. The layering and animation functions are tricky so be gentle with them. If you have never used [Chrome Developer Tools](https://developer.chrome.com/devtools), now is the time to learn! 
 
 ### Basic Commands:
 * Undo: ⌘ + z

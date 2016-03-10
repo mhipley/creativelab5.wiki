@@ -1,10 +1,9 @@
-
+![](http://marthahipley.com/images/hoops.gif)
 
 Are you tired of tech interviews that expect you to jump through hoops in the name of "company culture" and "making things that matter"? Are you tired of application exercises that are simply unpaid labor in disguise? Here's a cheat sheet for Google's latest Creative Lab 5 [application](https://www.creativelab5.com) if you're stuck or just feel like gumming up their works. Here is a fool proof guide to getting that super important code crab seal of approval.
 
 ### Basic Tips:
 I completed the exercise using Google Chrome. It got buggy as hell by the end, so I would recommend turning off ad blocking plugins (including Ghostery) and anything else that might make things wonky. The page uses a canvas so you can't right click on elements to inspect them, but you can still just open up the console through the hamburger menu. The layering and animation functions are tricky so be gentle with them.
-
 
 ### Basic Commands:
 * Undo: ⌘ + z
@@ -15,7 +14,6 @@ I completed the exercise using Google Chrome. It got buggy as hell by the end, s
 * Anchor Tool: ⌘ + click
 * Play/Pause animation: space par
 * Select Group: click + drag -or- hold select & click multiple
-
 
 ### hidden.js
 If you open up the Elements Tab in the Developer Tools in Chrome, you'll find a file called [hidden.js](https://www.creativelab5.com/scripts/hidden.js). If you open this file up in a new tab, you get a cute ascii picture of the Mona Lisa and a clue that reads:
@@ -77,4 +75,9 @@ I found this one by just typing in letters and seeing what console would try to 
 > Call finalTest() with a function of your own that returns the closest Google logo color hex for any hex given.
 > For example, for #FF7BAC, it should return #EA4235. Make sure to accept and return uppercase hex.
 
-Voila! Now you have a [beautiful entry](https://www.creativelab5.com/s/FmvZkP) into their dummo contest.
+### finalTest()
+I was basically able to solve this by Googling LOL. I found [this stackoverflow thread](http://stackoverflow.com/questions/4057475/rounding-colour-values-to-the-nearest-of-a-small-set-of-colours) and then repurposed their work for my needs. Pro-tip: #EA4235 is not the same as the Google brand color listed on [their own brand guide](https://design.google.com/articles/evolving-the-google-identity/)!! According to that link it is #EA4*3*35! But whatever, it doesn't matter. You can just grab the code in [googlecolors.js](https://github.com/mhipley/creativelab5/blob/master/googlecolors.js) and then paste that inside of the finalTest() function. My code uses JQuery, so make sure you've already added that to the console. And now you have the elite TECHNO CRAB.
+ 
+![](http://marthahipley.com/images/emoti-crab5.gif)
+
+Voila! Now you have a [beautiful entry](https://www.creativelab5.com/s/FmvZkP) into their dummo contest. If you need any other help or figure out that gradient thing just tweet at me, @everyartisugly.

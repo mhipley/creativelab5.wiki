@@ -76,7 +76,9 @@ I found this one by just typing in letters and seeing what console would try to 
 > For example, for #FF7BAC, it should return #EA4235. Make sure to accept and return uppercase hex.
 
 ### finalTest()
-I was basically able to solve this by Googling LOL. I found [this stackoverflow thread](http://stackoverflow.com/questions/4057475/rounding-colour-values-to-the-nearest-of-a-small-set-of-colours) and then repurposed their work for my needs. Pro-tip: #EA4235 is not the same as the Google brand color listed on [their own brand guide](https://design.google.com/articles/evolving-the-google-identity/)!! According to that link it is #EA4*3*35! But whatever, it doesn't matter. You can just grab the code in [googlecolors.js](https://github.com/mhipley/creativelab5/blob/master/googlecolors.js) and then paste that inside of the finalTest() function. My code uses JQuery, so make sure you've already added that to the console. And now you have the elite TECHNO CRAB.
+I was basically able to solve this by Googling LOL. I found [this stackoverflow thread](http://stackoverflow.com/questions/4057475/rounding-colour-values-to-the-nearest-of-a-small-set-of-colours) and then repurposed their work for my needs. This is actually a cool little algorithm problem and it's interesting to read through their process BUT I have also literally never worked in a dev team where it made sense to redo someone else's work from scratch just for lols. Stand on the shoulders of stackoverflowers past! Save your mental energy for whatever you are gonna make later.
+
+Pro-tip: #EA4235 is not the same as the Google brand color listed on [their own brand guide](https://design.google.com/articles/evolving-the-google-identity/)!! According to that link it is #EA4*3*35! But whatever, it doesn't matter. You can just grab the code in [googlecolors.js](https://github.com/mhipley/creativelab5/blob/master/googlecolors.js) and then paste that inside of the finalTest() function. My code uses JQuery, so make sure you've already added that to the console. And now you have the elite TECHNO CRAB.
  
 ![](http://marthahipley.com/images/emoti-crab5.gif)
 

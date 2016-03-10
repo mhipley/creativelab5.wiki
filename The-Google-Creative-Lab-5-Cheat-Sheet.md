@@ -53,7 +53,7 @@ When you click on an element on the page, the console tells you a cute name for 
 You can use this to change the fill color of an element, ex.: `Curtis.fill("#FF9900")`
 
 ### gradients
-h/t to [Andrew Miksch](https://github.com/superandrew123) for helping with this one. There are 8 gradients: "chocolate," "cookie," "metal," "nantucket," "ocean," "rainbow," "storm," and "sunset." You can apply them to an element a la `Curtis.fill(gradient.sunset)`
+h/t to [Andrew Miksch](https://github.com/superandrew123) for helping with this one. There are 8 gradients: "chocolate," "cookie," "metal," "nantucket," "ocean," "rainbow," "storm," and "sunset." You can apply them to an element a la `Curtis.fill(gradient.sunset)`.
 
 ### strokeWidth()
 Use this to change the width of the stroke on any element, ex.: `Curtis.strokeWidth(5)`

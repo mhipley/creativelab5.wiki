@@ -22,7 +22,7 @@ If you open up the Elements Tab in the Developer Tools in Chrome, you'll find a 
 "#CL5" has 5 classes, moony, turtle, wormtail, padfood, and prongs (LOL NERDS). Now you can start messing in the console.
 
 ## Console commands
-There's a ton of stuff you can do in the Console tab of Developer Tools to control the page. I probably didn't find it all because I found the command to solve the final puzzle and just beat that part. Here's as much as I figured out:
+There's a ton of stuff you can do in the Console tab of Developer Tools to control the page. I probably didn't find it all because I found the command to solve the final puzzle and just beat that part. You have to call these more or less in the order below, or you won't be able to access the final puzzle. Here's as much as I figured out:
 
 ### adding JQuery
 I ended up using JQuery for my solution to the final puzzle and it was helpful to have in general. You can add it to the console by just copying everything from [here](http://code.jquery.com/jquery-latest.min.js) and pasting it in.

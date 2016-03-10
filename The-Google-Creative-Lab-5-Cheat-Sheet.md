@@ -38,9 +38,6 @@ This gives you a hint to direct you to hidden.js....
 
 Type `document.getElementById('rabbit').className += 'turtle';` into the console to add the class to "#rabbit" as you were directed in hidden.js. This gives you 1 hint: weird()
 
-### gradients
-I didn't rly mess with this but there's an array called gradient that includes "chocolate," "cookie," "metal," "nantucket," "ocean," "rainbow," "storm," and "sunset."
-
 ### weird()
 Typing this in gets you another clue: decode() this: Y3JlYXRpdmVsYWI1LmNvbS9yYWJiaXRob2xl
 
@@ -54,6 +51,9 @@ When you click on an element on the page, the console tells you a cute name for 
 
 ### fill()
 You can use this to change the fill color of an element, ex.: `Curtis.fill("#FF9900")`
+
+### gradients
+h/t to [Andrew Miksch](https://github.com/superandrew123) for helping with this one. There are 8 gradients: "chocolate," "cookie," "metal," "nantucket," "ocean," "rainbow," "storm," and "sunset." You can apply them to an element a la `Curtis.fill(gradient.sunset)`
 
 ### strokeWidth()
 Use this to change the width of the stroke on any element, ex.: `Curtis.strokeWidth(5)`

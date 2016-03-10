@@ -41,11 +41,16 @@ This gives you a hint to direct you to hidden.js
 ### ¯\_(ツ)_/¯ 
 Type `document.getElementById('rabbit').className += 'turtle';` into the console to add the class to "#rabbit" as you were directed in hidden.js. This gives you 1 hint: weird()
 
+### gradients
+I didn't rly mess with this but there's an array called gradient that includes "chocolate," "cookie," "metal," "nantucket," "ocean," "rainbow," "storm," and "sunset."
+
 ### weird()
 Typing this in gets you another clue: decode() this: Y3JlYXRpdmVsYWI1LmNvbS9yYWJiaXRob2xl
 
 ### decode()
-`decode("Y3JlYXRpdmVsYWI1LmNvbS9yYWJiaXRob2xl")` yields "Like N64 but better." This is when I started to get bored with all the runaround.
+`decode("Y3JlYXRpdmVsYWI1LmNvbS9yYWJiaXRob2xl")` yields "Like N64 but better." 
+
+This is when I started to get bored with all the runaround.
 
 ### editing elements
 When you click on an element on the page, the console tells you a cute name for it, ex. "Curtis." You can use all of the following commands to alter these elements:
@@ -69,7 +74,7 @@ You can also set variables for colors and use them in these functions.
 
 ### activatePen()
 I found this one by just typing in letters and seeing what console would try to autocomplete. This gives you the "last challenge":
-**Call finalTest() with a function of your own that returns the closest Google logo color hex for any hex given.**
-**20160307-07.js:32 For example, for #FF7BAC, it should return #EA4235. Make sure to accept and return uppercase hex.**
+> Call finalTest() with a function of your own that returns the closest Google logo color hex for any hex given.
+> For example, for #FF7BAC, it should return #EA4235. Make sure to accept and return uppercase hex.
 
 Voila! Now you have a [beautiful entry](https://www.creativelab5.com/s/FmvZkP) into their dummo contest.

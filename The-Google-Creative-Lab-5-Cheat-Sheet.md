@@ -44,7 +44,29 @@ Typing this in gets you another clue: decode() this: Y3JlYXRpdmVsYWI1LmNvbS9yYWJ
 ### decode()
 `decode("Y3JlYXRpdmVsYWI1LmNvbS9yYWJiaXRob2xl")` yields "Like N64 but better." 
 
-This is when I started to get bored with all the runaround.
+This is when I started to get bored with all the runaround... until [Thomas Wing-Evans](http://www.thomaswingevans.co.uk/) pointed out that my original loophole for calling activatePen() had closed. If you pop that string into a Base64 decoder ([here's one](https://www.base64decode.org/)), you get the following url:
+
+[https://www.creativelab5.com/rabbithole](https://www.creativelab5.com/rabbithole)
+
+This asks you...
+
+> By listing the first six prime numbers: 2, 3, 5, 7, 11, and 13, we can see that the 6th prime is 13. What is the 10,001st prime number?
+
+Judging by the frequency of this question on stack overflow, it's a pretty standard programming problem. But you can just snag the answer from any one of those threads, which is 104743, which you need to use with activatePen().
+
+### activatePen()
+I originally found this one by just typing in letters and seeing what console would try to autocomplete. I called the function without putting in the answer from the rabbithole. BUT this loophole has since been closed. I rooted around a bit in the source code but ended up just going back to the last working clue for Thomas (thx!).
+
+When you call activatePen(104743) you get this "last challenge":
+> Call finalTest() with a function of your own that returns the closest Google logo color hex for any hex given.
+> For example, for #FF7BAC, it should return #EA4235. Make sure to accept and return uppercase hex.
+
+### finalTest()
+I was basically able to solve this by Googling, LOL. I found [this stackoverflow thread](http://stackoverflow.com/questions/4057475/rounding-colour-values-to-the-nearest-of-a-small-set-of-colours) and then repurposed their work for my needs. This is actually a cool little algorithm problem and it's interesting to read through their process BUT I have also literally never worked in a dev team where it made sense to redo someone else's work from scratch just for lols. Stand on the shoulders of stackoverflowers past! Save your mental energy for whatever you are gonna make later.
+
+Pro-tip: #EA4235 is not the same as the Google brand color listed on [their own brand guide](https://design.google.com/articles/evolving-the-google-identity/)!! According to that link it is #EA4*3*35! But whatever, it doesn't matter. You can just grab the code in [googlecolors.js](https://github.com/mhipley/creativelab5/blob/master/googlecolors.js) and then paste that inside of the finalTest() function. My code uses JQuery, so make sure you've already added that to the console. And now you have the elite TECHNO CRAB.
+ 
+![](http://marthahipley.com/images/emoti-crab5.gif)
 
 ### editing elements
 When you click on an element on the page, the console tells you a cute name for it, ex. "Curtis." You can use all of the following commands to alter these elements:
@@ -68,18 +90,6 @@ This breaks the edge of an element so that it's an open line. `Curtis.break()`
 This rejoins the edge. The border on the text input is actually a broken shape to start. `Curtis.join()`
 
 You can also set variables for colors and use them in these functions.
-
-### activatePen()
-I found this one by just typing in letters and seeing what console would try to autocomplete. This gives you the "last challenge":
-> Call finalTest() with a function of your own that returns the closest Google logo color hex for any hex given.
-> For example, for #FF7BAC, it should return #EA4235. Make sure to accept and return uppercase hex.
-
-### finalTest()
-I was basically able to solve this by Googling, LOL. I found [this stackoverflow thread](http://stackoverflow.com/questions/4057475/rounding-colour-values-to-the-nearest-of-a-small-set-of-colours) and then repurposed their work for my needs. This is actually a cool little algorithm problem and it's interesting to read through their process BUT I have also literally never worked in a dev team where it made sense to redo someone else's work from scratch just for lols. Stand on the shoulders of stackoverflowers past! Save your mental energy for whatever you are gonna make later.
-
-Pro-tip: #EA4235 is not the same as the Google brand color listed on [their own brand guide](https://design.google.com/articles/evolving-the-google-identity/)!! According to that link it is #EA4*3*35! But whatever, it doesn't matter. You can just grab the code in [googlecolors.js](https://github.com/mhipley/creativelab5/blob/master/googlecolors.js) and then paste that inside of the finalTest() function. My code uses JQuery, so make sure you've already added that to the console. And now you have the elite TECHNO CRAB.
- 
-![](http://marthahipley.com/images/emoti-crab5.gif)
 
 Voila! Now you have a [beautiful entry](https://www.creativelab5.com/s/tICknx) into their dummo contest. If you need any other help or wanna mutually whine about the evils of tech just tweet at me, [@everyartisugly](https://twitter.com/everyartisugly).
 

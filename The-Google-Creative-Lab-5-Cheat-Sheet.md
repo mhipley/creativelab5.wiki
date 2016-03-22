@@ -57,7 +57,7 @@ Judging by the frequency of this question on stack overflow, it's a pretty stand
 ### activatePen()
 I originally found this one by just typing in letters and seeing what console would try to autocomplete. I called the function without putting in the answer from the rabbithole. BUT this loophole has since been closed. I rooted around a bit in the source code but ended up just going back to the last working clue for Thomas (thx!).
 
-When you call activatePen(104743) you get this "last challenge":
+When you call `activatePen(104743)` you get this "last challenge":
 > Call finalTest() with a function of your own that returns the closest Google logo color hex for any hex given.
 > For example, for #FF7BAC, it should return #EA4235. Make sure to accept and return uppercase hex.
 

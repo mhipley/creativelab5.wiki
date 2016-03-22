@@ -56,6 +56,7 @@ Judging by the frequency of this question on stack overflow, it's a pretty stand
 
 ### activatePen()
 I originally found this one by just typing in letters and seeing what console would try to autocomplete. I called the function without putting in the answer from the rabbithole. BUT this loophole has since been closed....
+
 ![](https://media2.giphy.com/media/TaFTuXWTJf2iA/200.gif)
 
 I rooted around a bit in the source code but ended up just going back to the last working clue for Thomas (thx!).
